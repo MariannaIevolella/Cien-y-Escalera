@@ -1,0 +1,39 @@
+# depslib dependency file v1.0
+1719202021 source:c:\users\usuario\onedrive - frgp.utn.edu.ar\desktop\tp final programacion i\entrega\cien y escalera\main.cpp
+	<iostream>
+	<cstdlib>
+	<cstdio>
+	<ctime>
+	<algorithm>
+	"funciones.h"
+	"funcionunjugador.h"
+	"funcionesdosjugadores.h"
+	"menues.h"
+
+1719202196 c:\users\usuario\onedrive - frgp.utn.edu.ar\desktop\tp final programacion i\entrega\cien y escalera\funciones.h
+
+1719232926 c:\users\usuario\onedrive - frgp.utn.edu.ar\desktop\tp final programacion i\entrega\cien y escalera\funcionunjugador.h
+
+1719201531 c:\users\usuario\onedrive - frgp.utn.edu.ar\desktop\tp final programacion i\entrega\cien y escalera\menues.h
+
+1719233779 c:\users\usuario\onedrive - frgp.utn.edu.ar\desktop\tp final programacion i\entrega\cien y escalera\funcionesdosjugadores.h
+
+1750807938 source:c:\users\usuario\desktop\tecnicatura programacion\1-primer cuatrimestre\c1-programacion\8) tp final\entrega\entrega\cien y escalera\main.cpp
+	<iostream>
+	<cstdlib>
+	<cstdio>
+	<ctime>
+	<algorithm>
+	"funciones.h"
+	"funcionunjugador.h"
+	"funcionesdosjugadores.h"
+	"menues.h"
+
+1750807938 c:\users\usuario\desktop\tecnicatura programacion\1-primer cuatrimestre\c1-programacion\8) tp final\entrega\entrega\cien y escalera\funciones.h
+
+1750807938 c:\users\usuario\desktop\tecnicatura programacion\1-primer cuatrimestre\c1-programacion\8) tp final\entrega\entrega\cien y escalera\funcionunjugador.h
+
+1750807938 c:\users\usuario\desktop\tecnicatura programacion\1-primer cuatrimestre\c1-programacion\8) tp final\entrega\entrega\cien y escalera\funcionesdosjugadores.h
+
+1750807938 c:\users\usuario\desktop\tecnicatura programacion\1-primer cuatrimestre\c1-programacion\8) tp final\entrega\entrega\cien y escalera\menues.h
+
